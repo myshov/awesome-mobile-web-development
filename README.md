@@ -114,6 +114,7 @@ All that you need to create a great mobile web experience.
 - [PageSpeed](https://www.modpagespeed.com) - Web server modules that optimize your site automatically.
 - [Site Speed Checker](https://www.thinkwithgoogle.com/feature/mobile) - Compare the speed of your mobile site to others.
 - [Test Your Mobile Speed](https://testmysite.withgoogle.com/intl/en-gb) - The tool from Google that performs comprehesive speed check of the mobile site.
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension to inspect live web pages and extract responsive CSS, Tailwind v4 tokens, typography, and contrast ratios.
 - [Webpagetest](https://webpagetest.org) - Website speed test from multiple locations using real browsers and at real consumer connection speeds.
 
 
